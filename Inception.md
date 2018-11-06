@@ -33,3 +33,7 @@ The second part of the development is an extension of the climate impact algorit
 
 **Initial Architecture**![rain (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/initial%20diagram.JPG)
 
+**Testing Strategy**:
+
+To test the algorithm's correctness, we will run the algorithm on historical data, which means we run the test over last year figures are based on two years ago. And we would like to get the results we have of the last year.
+
