@@ -12,5 +12,10 @@ Scientific Background: There is a decline in the communication channel path-Eart
 - Attenuation by sand and dust storms.
 - Attenuation of fog.
 
-![project logo (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/gass.JPG)
+![gass (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/gass.JPG)
+
+![cloud (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/cloud.JPG)
+
+![rain (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/rain.JPG)
+
 
