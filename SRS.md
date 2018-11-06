@@ -13,5 +13,5 @@ Scientific Background: There is a decline in the communication channel path-Eart
 - Attenuation of fog.
 
 ![project logo (this one for is taken from basecamp - a project management service)]
-(https://github.com/MichaLasry/Final-project/blob/master/gass.JPGPG)
+(https://github.com/MichaLasry/Final-project/blob/master/gass.JPG)
 
