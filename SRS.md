@@ -32,3 +32,4 @@ The proposed solution - the premise is that with the prediction algorithm it wil
 Predicting performance and improvement will be performed using an algorithm that simulates the weather and its impact on the performance of the communication channel.
 
 The data on which the algorithm will be based will be historical data of rainfall, fog and snow temperatures, and other effects that can cause frequency disruptions.
+
