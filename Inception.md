@@ -31,5 +31,5 @@ Deployment of the project It is planned that the initial development of an algor
 
 The second part of the development is an extension of the climate impact algorithm for two major continents planned to 31.7.19.
 
-**Initial Architecture**
+**Initial Architecture**![rain (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/initial%20diagram.JPG)
 
