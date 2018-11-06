@@ -1,8 +1,5 @@
 # Project Inception / Planning Page
 
-### Development
-we will develop the application in the agile method for an easy way to follow up on our project.
-
 ### Initial Planning.
 -**Step one**: We'll search data for a selected region and a particular year(like temperature, rain, snow, fog, atmosphere gas, wind, sandstorms, dest and more..), then we will look for additional data for that area of the following year. 
 
@@ -10,7 +7,7 @@ we will develop the application in the agile method for an easy way to follow up
 
 -**Step three**: Considered under these historical data, if we were able to predict the weather for the following year. If we were able to predict, we will try to predict the weather based on the current two previous years in the same area selected.
 
-**Step four**: Assuming that our algorithm has been able to predict, we will want to test it for another area.
+-**Step four**: Assuming that our algorithm has been able to predict, we will want to test it for another area.
 
 ### Risk Management:
 - Incorrect reading or incorrect analysis of data.
@@ -21,3 +18,18 @@ we will develop the application in the agile method for an easy way to follow up
 - We will simulate weather data and see if the algorithm can decode the data correctly.
 - We will need to check which data give more percentages in the calculation of the nearest forecast, and which ones give less.
 - We will examine the differences between the regions and bridge the gap by adding the new properties to the algorithm's computation database.
+
+### Development
+we will develop the algorithm in the agile method for an easy way to follow up on our project.
+Our project will be accompanied by a project management system at Github.
+
+**Tools**:
+The algorithm will be written in the language of Matlab.
+
+**Deployment**: 
+Deployment of the project It is planned that the initial development of an algorithm for the impact of the weather in one area will be ready until 30.4.19.
+
+The second part of the development is an extension of the climate impact algorithm for two major continents planned to 31.7.19.
+
+**Initial Architecture**
+
