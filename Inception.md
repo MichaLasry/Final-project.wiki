@@ -10,3 +10,8 @@ we will develop the application in the agile method for an easy way to follow up
 -**Step three**: Considered under these historical data, if we were able to predict the weather for the following year. If we were able to predict, we will try to predict the weather based on the current two previous years in the same area selected.
 
 **Step four**: Assuming that our algorithm has been able to predict, we will want to test it for another area.
+
+### Risk Management:
+- Incorrect reading or incorrect analysis of data.
+- The inaccuracy of weather forecast.
+- Incompatibility of the algorithm in a different region.
