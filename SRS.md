@@ -29,7 +29,7 @@ Because increasing the number of stations and satellites harms the economic mode
 
 The proposed solution - the premise is that with the prediction algorithm it will be possible to lower the perimeter margin significantly. And by this improve system efficiency by tens of percent 1dB -2dB.
 
-Predicting performance and improvement will be performed using an algorithm that simulates the weather and its impact on the performance of the communication channel.
+Predicting performance and improvement will be performed using an algorithm that simulates the weather, and its impact on the performance of the communication channel.
 
-The data on which the algorithm will be based will be historical data of rainfall, fog and snow temperatures, and other effects that can cause frequency disruptions.
+The data on which the algorithm will be based, will be historical data of rainfall, fog and snow temperatures, and other effects that can cause frequency disruptions.
 
