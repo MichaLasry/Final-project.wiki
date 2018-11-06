@@ -1,3 +1,4 @@
+# Project Inception / Planning Page
 
 ### Development
 we will develop the application in the agile method for an easy way to follow up on our project.
@@ -15,3 +16,8 @@ we will develop the application in the agile method for an easy way to follow up
 - Incorrect reading or incorrect analysis of data.
 - The inaccuracy of weather forecast.
 - Incompatibility of the algorithm in a different region.
+
+**how do we deal with them?**
+- We will simulate weather data and see if the algorithm can decode the data correctly.
+- We will need to check which data give more percentages in the calculation of the nearest forecast, and which ones give less.
+- We will examine the differences between the regions and bridge the gap by adding the new properties to the algorithm's computation database.
