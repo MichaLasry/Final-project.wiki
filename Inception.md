@@ -4,7 +4,7 @@
 The project will be implemented using the waterfall method. This method is very suitable for us to work with the project since it needs to be well organized and perform it step-by-step.
 Requirements, implementation, planning, testing, and maintenance. 
 
-### Initial Planning.
+### Product Description Initial planning.:
 -**Step one**: We'll search data for a selected region and a particular year(like temperature, rain, snow, fog, atmosphere gas, wind, sandstorms, dest and more..), then we will look for additional data for that area of the following year. 
 
 -**Step tow**: We will try to predict the weather at a certain time of the following year, by the data of the previous year at the same time, and on the same day an hour and a half before the desired hour.
