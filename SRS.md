@@ -19,6 +19,15 @@ The software product will be display as an algorithm in Matlab environment, whic
 
 ![rain (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/rain.JPG)
 
+**Advantages**:
+There are quite a few adaptive techniques that solve the problem of atmospheric effects by satellite delay or leaving blank margins in each calculation to keep the system stable.
+
+Our solution will work with the self-learning system. The assumption is that with a prediction algorithm, the system margins can be significantly reduced, thereby improving the efficiency of the system by tens of percent.
+
+This algorithm can also serve as a basis for the decision-making mechanism for future beneficial routes.
+
+This mechanism can improve the conventional methods of SITE DIVERSITY both in the soil and in the satellite to improve communication system performance.
+
 ### Defining the problem:
 In order to increase the economic efficiency of the satellite communications projects, there is a need to increase the throughput to the network while maintaining low increases.
 This goal can be achieved by increasing:
