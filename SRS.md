@@ -4,11 +4,23 @@
 The project forms Genesis - global earth, low latency, extreme broadband satellite access;
 
 The purpose of the project is to develop a model for predicting weather and improving communication broadband characteristics for satellite LEO, by deep learning.
-The software product presented is an algorithm in the Matlab environment, which describes the solution to the situation.
+The software product will be display as an algorithm in Matlab environment, which describes the solution to the situation.
 
-**Scientific Background**: There is a decline in the communication channel path-Earth space, in relation to a general decline in space, It's caused by the following symptoms:
+**Review**:
+
+In the continuation of the document, we will detail the planning process. We'll see this by showing the main user scenario that will be most commonly used by stakeholders.
+
+Also, we will detail the requirements for the software being built.
+Description of the main formal use cases. Below we'll talk about the other requirements - user stories.
+
+We will describe the functional option available to the user using diagrams that show in a general way. In addition, we'll outline the environmental requirements - including hardware requirements and work environment in which we work, database, and software programs which we use.
+
+Finally, we will detail the known requirements that we would like to clarify with the customers
+
+
+**Scientific Background**: There is a decline in the communication channel Earth-space, in relation to a general decline in space, It's caused by the following symptoms:
 - Attenuation by atmospheric gases.
-- Attenuation by rain and other precipitation and clouds.
+- Attenuation by rain, precipitation, and clouds.
 - Attenuation by sand and dust storms.
 - Attenuation of fog.
 
@@ -31,5 +43,5 @@ The proposed solution - the premise is that with the prediction algorithm it wil
 
 Predicting performance and improvement will be performed using an algorithm that simulates the weather, and its impact on the performance of the communication channel.
 
-The data on which the algorithm will be based, will be historical data of rainfall, fog and snow temperatures, and other effects that can cause frequency disruptions.
+The data on which the algorithm will be based will be historical data of rainfall, fog and snow temperatures, and other effects that can cause frequency disruptions.
 
