@@ -55,7 +55,10 @@ Description of the main formal use cases. Below we'll talk about the other requi
 
 We will describe the functional option available to the user using diagrams that show in a general way. In addition, we'll outline the environmental requirements - including hardware requirements and work environment in which we work, database, and software programs which we use.
 
-Finally, we will detail the known requirements that we would like to clarify with the customers
+Finally, we will detail the known requirements that we would like to clarify with the customers.
+
+## Environmental requirements:
+
 
 
 
