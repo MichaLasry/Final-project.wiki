@@ -28,7 +28,7 @@ we will develop the algorithm in the agile method for an easy way to follow up o
 Our project will be accompanied by a project management system at Github.
 
 **Tools**:
-The algorithm will be written in the language of Matlab.
+The algorithm will be written in Matlab.
 
 **Deployment**: 
 Deployment of the project It is planned that the initial development of an algorithm for the impact of the weather in one area will be ready until 30.4.19.
