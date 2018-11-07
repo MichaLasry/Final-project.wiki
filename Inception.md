@@ -4,6 +4,18 @@
 The project will be implemented using the waterfall method. This method is very suitable for us to work with the project since it needs to be well organized and perform it step-by-step.
 Requirements, implementation, planning, testing, and maintenance. 
 
+
+### Research Program:
+The project framework, research and development of resource optimization in satellite LEO constellations, will produce a set of recommendations for the use of technologies that enable LEO satellite resources to be exhausted while saving limited communication resources.
+
+The recommendations will form the basis for creating a global standard for the work of the ground system in full integration with the space segment and terminals that meet the needs of different market segments.
+
+Predicting performance and improvement will be done by:
+A. Constructing a first algorithm that simulates the de-interference as a result of LEO's relative motion to ground stations and aircraft.
+B. A second algorithm simulates the weather and its effect on communication channel performance.
+
+These two algorithms will enable us to train the network optimally.
+
 ### Product Description Initial planning.:
 -**Step one**: We'll search data for a selected region and a particular year(like temperature, rain, snow, fog, atmosphere gas, wind, sandstorms, dest and more..), then we will look for additional data for that area of the following year. 
 
