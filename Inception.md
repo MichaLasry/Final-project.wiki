@@ -30,10 +30,18 @@ These two algorithms will enable us to train the network optimally.
 - The inaccuracy of weather forecast.
 - Incompatibility of the algorithm in a different region.
 
+**Technological deficiencies**
+- Lack of tagged information of the channels under different conditions and different scenarios.
+- With the aim to train network required large amounts of information is tagged.
+
 **how do we deal with them?**
 - We will simulate weather data and see if the algorithm can decode the data correctly.
 - We will need to check which data give more percentages in the calculation of the nearest forecast, and which ones give less.
 - We will examine the differences between the regions and bridge the gap by adding the new properties to the algorithm's computation database.
+
+- We develop the simulation tools that allow us to generate large amounts of information from tagging.
+- At the same time, a database of literature and other information can be created.
+These tools and capabilities will enable us to train the network.
 
 ### Development
 we will develop the algorithm in the agile method for an easy way to follow up on our project.
