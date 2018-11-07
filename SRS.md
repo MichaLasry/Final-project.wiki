@@ -43,7 +43,7 @@ Predicting performance and improvement will be performed using an algorithm that
 
 The data on which the algorithm will be based will be historical data of rainfall, fog and snow temperatures, and other effects that can cause frequency disruptions.
 
-**The objective of the study is the development of simulation tools and prediction algorithms and performance improvement.**
+**The goal of research to develop algorithms is based on deep learning that will enable forecasting and improving the performance of the satellite communication system.**
 
 
 **Review**:
