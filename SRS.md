@@ -34,6 +34,9 @@ Predicting performance and improvement will be performed using an algorithm that
 
 The data on which the algorithm will be based will be historical data of rainfall, fog and snow temperatures, and other effects that can cause frequency disruptions.
 
+**The objective of the study is the development of simulation tools and prediction algorithms and performance improvement.**
+
+
 **Review**:
 
 In the continuation of the document, we will detail the planning process. We'll see this by showing the main user scenario that will be most commonly used by stakeholders.
