@@ -57,7 +57,9 @@ We will describe the functional option available to the user using diagrams that
 
 Finally, we will detail the known requirements that we would like to clarify with the customers.
 
-## Environmental requirements:
+### Environmental requirements: Matlab software.
+**An interested party and its purpose**: Genesis and its goal are: to streamline the satellite transmission by maximizing the bandwidth usage of existing infrastructure.
+
 
 
 
