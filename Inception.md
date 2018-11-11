@@ -39,8 +39,10 @@ These two algorithms will enable us to train the network optimally.
 - We will need to check which data give more percentages in the calculation of the nearest forecast, and which ones give less.
 - We will examine the differences between the regions and bridge the gap by adding the new properties to the algorithm's computation database.
 
-- We develop the simulation tools that allow us to generate large amounts of information from tagging.
-- At the same time, a database of literature and other information can be created.
+- We will use at 'active learning technology' that can interactively ask the information source, What is the classification of this data ? in order to obtain the desired output at new data points.
+
+-  We develop the simulation tools that allow us to generate large amounts of information from tagging. At the same time, a database of literature and other information can be created.
+
 These tools and capabilities will enable us to train the network.
 
 ### Development
