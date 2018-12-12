@@ -1,18 +1,32 @@
-There are currently on the market quite a few adaptive techniques to improve the utilization of the satellite communication channel. But they all do it by satellite delay. Another part of the phenomenon is more rapid and more random, cannot be offset by standard testing mechanisms.
-and therefore the existing techniques leave margins in each calculation to keep the system stable.
-Our proposed method uses a new technology called 'deep learning'. We will explain what 'deep learning' is, as background, to show the mechanism that uses it.
-
-Deep learning is a relatively new field in the world of machine learning.
-Deep learning attempts to simulate the learning process of the human brain, building on neuronal networks with multiple layers and neurons (hundreds of millions of learning parameters).
-The network is trained on a learning system from examples, similar to the learning process of the human brain.
-
-A more private algorithm is called 'active learning' - it is a special case of more controlled learning in which a learning algorithm can interactively ask the information source, What is the classification of this data ? in order to obtain the desired output at new data points.
-
-Conclusions ahead of the proposed solution:
-Assume a baseline assumption that with the prediction algorithm, the system margin can be significantly reduced. And by this improve system efficiency by tens of percent.
-Using the right algorithms to predict the next situation by analyzing and filtering information coming from multiple sensors simultaneously (terminals).
-
-conclusion:
-Our algorithm will have to be adaptive to cover weather changes in specific places due to climate change and geometry.
-Our algorithm can also serve as a basis for the decision-making mechanism for optimal future routing, and to serve as a good basis for a timely and calculated SPACE DIVERSITY.
-This mechanism can also improve SITE DIVERSITY's accepted methods of land and satellite communication.
+Today there are several adaptive techniques in the market that can improve
+the satellite communications channel in existing infrastructures.
+They all work by Satellite Delay.
+Satellite Delay is the time that elapses until the information arrives at the
+ground station from the transmission station of the satellite.
+Furthermore, when a ground station transmits random atmospheric
+phenomena that may disturb the transmission and the mechanisms feedback can&#39;t
+offset them it leaves margins in each calculation in order to maintain the system
+stability.
+The whole project streamlines the satellite communication system in both
+directions, both of the satellite delay and increasing the throughput without
+reducing margins.
+The project will focus on increasing the throughput produced from each
+ground station and satellite.
+Before we present the algorithm of this purpose, we should understand what
+In-depth learning is.
+In-depth Learning is a relatively new field in all kinds of learning systems.
+It tries to imitate the learning process in the human brain, based on neuronal
+networks with a large number of learning parameters.
+The network is trained on the basis of learning from examples similar to the
+human learning process.
+A more specific protocol for in-depth learning is the active learning in which a
+the learning algorithm can interactively query the source of the data to obtain the
+desired output at new data points.
+The goal of the project is to develop a weather forecasting algorithm by
+studying a system with historical data that can analyze the desired and best
+throughput for the next transmission.
+This algorithm will also use Active Learning because it needs to filter out
+information from many sensors.
+The result will be a weather forecasting algorithm.
+This weather forecasting algorithm will significantly reduce the margins of the
+system and thereby improve system efficiency by tens of percent.
