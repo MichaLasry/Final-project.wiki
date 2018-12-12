@@ -1,65 +1,43 @@
-# Project Inception / Planning Page
+# תכנון.
 
-### **Process:** 
-The project will be implemented using the waterfall method. This method is very suitable for us to work with the project since it needs to be well organized and perform it step-by-step.
-Requirements, implementation, planning, testing, and maintenance. 
+### **תהליך:** 
+הפרויקט יבוצע בשיטת WatterFall. שיטה זו מאוד תתאים לנו לעבוד עם הפרויקט שכן הוא צריך להיות מאורגן היטב ולבצע אותו צעד אחר צעד. דרישות, יישום, תכנון, בדיקה ותחזוקה.
 
+### **תכנית מחקר:**
+מסגרת הפרויקט, מחקר ופיתוח של ייעול משאבים בקונסטלציותLEO  לווייניות, נייצר אוסף של המלצות לשימוש בטכנולוגיות המאפשרות מיצוי משאבי לווייני LEO  תוך כדי חסכון במשאבי תקשורת מוגבלים. 
+ההמלצות יהוו בסיס ליצירת סטנדרט עולמי לעבודה של המערכת הקרקעית באינטגרציה מלאה עם מקטע החללי וטרמינלים העונים לצרכי פלחי שוק שונים. 
 
-### Research Program:
-The project framework, research and development of resource optimization in satellite LEO constellations, will produce a set of recommendations for the use of technologies that enable LEO satellite resources to be exhausted while saving limited communication resources.
+המטרה  של המחקר היא לפתח אלגוריתמים מבוססים על למידה עמוקה שיאפשרו חיזוי ושיפור ביצועי מערכת תקשורת הלוויינית.  _ 
+חיזוי הביצועים והשיפור יבוצעו באמצעות:
+א. בניית אלגוריתם ראשון המדמה באופן סטטיסטי את הדעיכות כתוצאה מהתנועה היחסית של הלוויין (נמוך מסלול) לתחנות קרקע ומטוסים 
+ב. אלגוריתם שני מדמה את מזג האוויר והשפעתו על ביצועי ערוץ התקשורת.
+שני אלגוריתמים אלו ויאפשרו לנו לאמן את הרשת באופן מיטבי.
+ 
+### **תכנון ראשוני של הפרויקט:**
+**שלב ראשון**: נחפש נתונים עבור אזור בשנה מסוימת (כמו טמפרטורה, גשם, שלג, ערפל, גז אווירה, רוח, סופות חול, אבק ועוד ..), לאחר מכן נחפש נתונים נוספים עבור אותו שטח אזור עבור השנה העוקבת.
 
-The recommendations will form the basis for creating a global standard for the work of the ground system in full integration with the space segment and terminals that meet the needs of different market segments.
+**שלב שני**: ננסה לחזות את מזג האוויר על האזור המייצג בזמן נבחר, בשנה הבאה. על פי נתוני השנה הקודמת באותו זמן ובאותו היום וגם שעה וחצי לפני השעה הרצויה. (פעולה זו מתבצעת כמערכת הלומדת.)
 
-Predicting performance and improvement will be done by:
-A. Constructing a first algorithm that simulates the de-interference as a result of LEO's relative motion to ground stations and aircraft.
-B. A second algorithm simulates the weather and its effect on communication channel performance.
+**שלב שלישי**:  אם הצלחנו בשלב הקודם לחזות את המזג אויר של השנה העוקבת ננסה לצפות עכשיו את המג אויר העכשווי בהתבסס על הנתונים שהשגנו עבור שני השנים הקודמות.
 
-These two algorithms will enable us to train the network optimally.
+**שלב רביעי**: נפעיל את האלגוריתם על אזור מייצג חדש.
 
-### Product Description Initial planning.:
--**Step one**: We'll search data for a selected region and a particular year(like temperature, rain, snow, fog, atmosphere gas, wind, sandstorms, dest and more..), then we will look for additional data for that area of the following year. 
+### **ניהול סיכונים:**
+- קריאה לא נכונה או ניתוח שגוי של נתונים.
+- אי דיוק של תחזית מזג האוויר.
+- חוסר התאמה של האלגוריתם באזור אחר.
 
--**Step tow**: We will try to predict the weather at a certain time of the following year, by the data of the previous year at the same time, and on the same day an hour and a half before the desired hour.
+**ליקויים טכנולוגיים** 
+- חוסר מידע מתויג של ערוצים בתנאים שונים ותרחישים שונים.
+- במטרה להכשיר את הרשת נדרש כמויות גדולות של מידע מתויג.
 
--**Step three**: Considered under these historical data, if we were able to predict the weather for the following year. If we were able to predict, we will try to predict the weather based on the current two previous years in the same area selected.
+**איך אנחנו מתמודדים איתם?**
+- נבנה מערכת סימולציה לקריאות וניתוח, ונאמן את האלגוריתם עליו על ידי נתונים קיימים.
+- נצטרך לבדוק אילו נתונים נותנים יותר אחוזים בחישוב התחזית הקרובה ביותר, ואילו מהם נותנים פחות.
+- נבחן את ההבדלים בין האזורים ונגשר על הפער על ידי הוספת מאפייני אקלים חדשים למסד הנתונים של האלגוריתם.
 
--**Step four**: Assuming that our algorithm has been able to predict, we will want to test it for another area.
+- נשתמש ב 'טכנולוגיית למידה פעילה' שיכולה לשאול באופן אינטראקטיבי את מקור המידע, מהו הסיווג של נתונים אלה? על מנת לקבל את הפלט הרצוי בנקודות נתונים חדשות.
 
-### Risk Management:
-- Incorrect reading or incorrect analysis of data.
-- The inaccuracy of weather forecast.
-- Incompatibility of the algorithm in a different region.
+- אנו מפתחים את כלי הסימולציה שמאפשרים לנו ליצור כמויות גדולות של מידע מתיוג. במקביל, ניתן ליצור מאגר מידע של ספרות ומידע אחר.
 
-**Technological deficiencies**
-- Lack of tagged information of the channels under different conditions and different scenarios.
-- With the aim to train network required large amounts of information is tagged.
-
-**how do we deal with them?**
-- We will simulate weather data and see if the algorithm can decode the data correctly.
-- We will need to check which data give more percentages in the calculation of the nearest forecast, and which ones give less.
-- We will examine the differences between the regions and bridge the gap by adding the new properties to the algorithm's computation database.
-
-- We will use at 'active learning technology' that can interactively ask the information source, What is the classification of this data ? in order to obtain the desired output at new data points.
-
--  We develop the simulation tools that allow us to generate large amounts of information from tagging. At the same time, a database of literature and other information can be created.
-
-These tools and capabilities will enable us to train the network.
-
-### Development
-we will develop the algorithm in the agile method for an easy way to follow up on our project.
-Our project will be accompanied by a project management system at Github.
-
-**Tools**:
-The algorithm will be written in Matlab.
-
-**Deployment**: 
-Deployment of the project It is planned that the initial development of an algorithm for the impact of the weather in one area will be ready until 30.4.19.
-
-The second part of the development is an extension of the climate impact algorithm for two major continents planned to 31.7.19.
-
-**Initial Architecture**![rain (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/dd.JPG)
-
-**Testing Strategy**:
-
-To test the algorithm's correctness, we will run the algorithm on historical data, which means we run the test over last year figures are based on two years ago. And we would like to get the results we have of the last year.
-
+כלים ויכולות אלה יאפשרו לנו להכשיר את הרשת.
