@@ -1,17 +1,27 @@
+<div dir="rtl">
+
 ## Software Requirements Specification.
-### introduction:
 
-The project forms Genesis - global earth, low latency, extreme broadband satellite access;
+### הקדמה:
 
-The purpose of the project is to develop a model for predicting weather and improving communication broadband characteristics for satellite LEO, by deep learning.
-The software product will be display as an algorithm in Matlab environment, which describes the solution to the situation.
+הפרויקט הראשי הינו במסגרת מאגד Genesis  - מאגד טכנולוגיות לתקשורת לוויינית בכיסוי עולמי רחב סרט עם שיהוי נמוך. 
+החלק שלנו בפרויקט מתמקד בפיתוח מודל לחיזוי מזג אויר ושיפור מאפייני ערוץ תקשורת של לווייני LEO, באמצעות 'למידה עמוקה'.
 
 
-**Scientific Background**: There is a decline in the communication channel Earth-space, in relation to a general decline in space, It's caused by the following symptoms:
-- Attenuation by atmospheric gases.
-- Attenuation by rain, precipitation, and clouds.
-- Attenuation by sand and dust storms.
-- Attenuation of fog.
+
+**רקע מדעי**: ישנה דעיכה בערוצי תקשורת  בנתיב חלל- כדור הארץ, ביחס לדעיכה כללית בחלל. והיא נגרמת מסכום התרומות הבאות
+
+•	הנחתה על ידי גזים אטמוספריים.
+
+•	הנחתה על ידי גשם, משקעים אחרים ועננים.
+
+•	הנחתה על ידי חול וסופות אבק.
+
+•	השפעות של ריבוי נתיבי תקשורת.
+
+•	בעיות הצבעה.
+
+
 
 ![gass (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/gass.JPG)
 
@@ -19,49 +29,44 @@ The software product will be display as an algorithm in Matlab environment, whic
 
 ![rain (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/rain.JPG)
 
-**Advantages**:
-There are quite a few adaptive techniques that solve the problem of atmospheric effects by satellite delay or leaving blank margins in each calculation to keep the system stable.
+**יתרונות**:
+ישנן לא מעט טכניקות שפותרות את הבעיה של ההשפעות האטמוספריות על ידי השהייה לווינית או שהן משאירות שוליים בשידור בכל חישוב כדי לשמור על יציבות המערכת.
 
-Our solution will work with the self-learning system. The assumption is that with a prediction algorithm, the system margins can be significantly reduced, thereby improving the efficiency of the system by tens of percent.
+הפתרון שלנו ישתמש במערכת הלמידה העצמית. ההנחה היא כי עם אלגוריתם חיזוי,ניתן יהיה להפחית את שולי המערכת  באופן משמעותי, ובכך לשפר את היעילות של המערכת בעשרות אחוזים.
 
-This algorithm can also serve as a basis for the decision-making mechanism for future beneficial routes.
+אלגוריתם זה יכול לשמש גם כבסיס למנגנון קבלת ההחלטות לנתיבים מועילים עתידיים.
 
-This mechanism can improve the conventional methods of SITE DIVERSITY both in the soil and in the satellite to improve communication system performance.
+מנגנון זה יכול לשפר את השיטות המקובלות של SITE DIVERSITY הן בקרקע והן בלוויין כדי לשפר את ביצועי מערכת התקשורת.
 
-### Defining the problem:
-In order to increase the economic efficiency of the satellite communications projects, there is a need to increase the throughput to the network while maintaining low increases.
-This goal can be achieved by increasing:
--The number of ground stations and satellites that serve the network.
--Bandwidth usage and high data transfer.
-Because increasing the number of stations and satellites harms the economic model of the network.
+### תאור הבעיה:
+במגמה להגדיל את היעילות הכלכלית של פרויקטי תקשורת לוויינית ישנו צורך בהגדלת ה-throughput  לרשת תוך כדי שמירה על עליות נמוכות.
+מטרה זו ניתן להשיג על ידי שני דרכים:
 
-**The reasonable solution is** - increasing the throughput that can be produced from any ground station and satellite.
+-	הגדלת מספר תחנות הקרקע והלוויינים המשרתים את הרשת.
+-	הגדלת השימוש ברוחב הסרט והעברת נתונים גדולה יותר.
 
-The proposed solution - the premise is that with the prediction algorithm it will be possible to lower the perimeter margin significantly. And by this improve system efficiency by tens of percent 1dB -2dB.
+מכיוון שהגדלת תחנות הקרקע והלוויינים יפגעו במודל הכלכלי של הפרויקט, הפתרון הסביר הוא להגדיל 
+את הthroughput  שניתן להפיק מכל תחנות קרקע ולווין קיימים.
 
-Predicting performance and improvement will be performed using an algorithm that simulates the weather, and its impact on the performance of the communication channel.
+**תיאור הפתרון המוצע**:
 
-The data on which the algorithm will be based will be historical data of rainfall, fog and snow temperatures, and other effects that can cause frequency disruptions.
+**שלב ראשון**: נחפש נתונים עבור אזור בשנה מסוימת (כמו: טמפרטורה, גשם, שלג, ערפל, גז אווירה, רוח, סופות חול ואבק), לאחר מכן, נחפש נתונים נוספים עבור אותו שטח אזור עבור השנה הבאה.
 
-**The goal of research to develop algorithms is based on deep learning that will enable forecasting and improving the performance of the satellite communication system.**
+**שלב שני**: ננסה לחזות את מזג האוויר על האזור המייצג בזמן נבחר בשנה הבאה, על פי נתוני השנה הקודמת באותו זמן ובאותו היום וגם שעה וחצי לפני השעה הרצויה. (פעולה זו מתבצעת כמערכת הלומדת.)
 
+**שלב שלישי**:  אם הצלחנו בשלב הקודם לחזות את המזג אויר של השנה העוקבת, ננסה לצפות עכשיו את מזג האוויר העכשווי בהתבסס על הנתונים שהשגנו עבור שתי השנים הקודמות.
 
-**Review**:
+**שלב רביעי**: נפעיל את האלגוריתם על אזור מייצג חדש.
 
-In the continuation of the document, we will detail the planning process. We'll see this by showing the main user scenario that will be most commonly used by stakeholders.
-
-Also, we will detail the requirements for the software being built.
-Description of the main formal use cases. Below we'll talk about the other requirements - user stories.
-
-We will describe the functional option available to the user using diagrams that show in a general way. In addition, we'll outline the environmental requirements - including hardware requirements and work environment in which we work, database, and software programs which we use.
-
-Finally, we will detail the known requirements that we would like to clarify with the customers.
-
-### Environmental requirements: Matlab software.
-**An interested party and its purpose**: Genesis and its goal are: to streamline the satellite transmission by maximizing the bandwidth usage of existing infrastructure.
+הפתרון המוצע מבטיח שבעזרת אלגוריתם החיזוי ניתן יהיה להפחית את שולי המערכת משמעותית. כך שביצועי המערכת ישתפרו בעשרות אחוזים.(1db-2db) 
+הנתונים עליהם יתבסס האלגוריתם יהיו נתונים היסטוריים של גשמים, ערפל וטמפרטורות שלג, וכן השפעות  אחרות שעלולות לגרום לשיבושים בתדר.
+מטרת המחקר, לפתח אלגוריתם שיתבסס על למידה עמוקה שיאפשר חיזוי ושיפור הביצועים של מערכת התקשורת הלוויינית.
 
 
 
 
 
+
+
+</div>
 
