@@ -1,6 +1,7 @@
-<div dir="rtl">
+
 
 ## Software Requirements Specification.
+<div dir="rtl">
 
 ### הקדמה:
 
