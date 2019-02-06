@@ -7,5 +7,7 @@
 
 ![](https://github.com/MichaLasry/Final-project/blob/master/22.JPG)
 
+![](https://github.com/MichaLasry/Final-project/blob/master/33.JPG)
 
+![](https://github.com/MichaLasry/Final-project/blob/master/44.JPG)
 </div>
