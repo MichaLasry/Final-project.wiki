@@ -3,7 +3,7 @@
 # שלבי המודל עבור הנחתת גשמים:
 ![](https://github.com/MichaLasry/Final-project/blob/master/11.JPG)
 
-
+![](https://github.com/MichaLasry/Final-project/blob/master/%D7%93%D7%92%D7%9E.JPG)
 
 
 </div>
