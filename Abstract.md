@@ -47,6 +47,6 @@
 
 ### נציג את המודלים לחישובי ההנחתות :
 
- - [Rainfull Attunation:](https://github.com/MichaLasry/Final-project/wiki/Model-of-Fog-Attunation)
+ - [Rainfull Attunation:](https://github.com/MichaLasry/Final-project/wiki/Model-of-Rain-Attunation)
 
 </div>
