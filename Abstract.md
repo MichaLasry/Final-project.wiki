@@ -9,5 +9,8 @@
 
 הגדרה: "Atmospheric Attenuation" - הנחתת אות תקשורת עקב תופעות המתרחשות בשכבת האטמוספירה, כלומר כמה כוח האות מופחת כאשר הוא עובר מהמשדר למקלט. המערכת שלנו מורכבת ממשדר ומקלט שהם צלחת לווין הממוקמת בתחנת קרקע ולוויין תקשורת הנמצא בחלל. באיור הנ"ל מתוארת הנחתת אות עקב גשמים-'Rain Attenuation'.
 
+![gass (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/rain-fade-img.jpg)
+
+ניתן לראות את איבוד  האות הנוצר עקב הפרעת הגשמים בזמן שהצלחת לוויין מנסה לקלוט את האותות האלקטרומגנטים הנשלחים מהלוויין.
 
 </div>
