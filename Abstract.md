@@ -56,7 +56,7 @@
  - [Cloud Attunation:](https://github.com/MichaLasry/Final-project/wiki/Model-of-Cloud-Attunation)
  - [Snow Attunation:](https://github.com/MichaLasry/Final-project/wiki/Model-of-Cloud-Attunation)
 
-בשלב השני נציג את טבלאות החישוב לפי נקודות זמן ואזור, כאשר העמודה הסופית היא ההנחתה הסופית.
+בשלב השני נציג את טבלאות החישוב לפי נקודות זמן ואזור, שנבנו על פי מודלי ההנחתות הנ"ל, כאשר העמודה הסופית היא ההנחתה הסופית.
 במחקר זה אנו מתיחסיים לחישוב ההנחתה כאשר מתרחש רק הנחתה אחת כל פעם באופן יחיד ולא כמה תופעות במקביל.
 
 
