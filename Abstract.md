@@ -45,9 +45,19 @@
 
 כעת, המערכת תעביר נתונים בעץ הסיווג שבנתה בשלב האימון, ותוכל לנבא הנחתה עתידית עבור נק' זמן בטווח ∆t .
 
+## הפתרון המוצע:
+
+בשלב הראשון נראה את חישובי ההנחתות עבור תופעות מזג האוויר השונות, 
+
 ### נציג את המודלים לחישובי ההנחתות :
 
  - [Rainfull Attunation:](https://github.com/MichaLasry/Final-project/wiki/Model-of-Rain-Attunation)
  - [Fog Attunation:](https://github.com/MichaLasry/Final-project/wiki/Model-of-Fog-Attunation)
  - [Cloud Attunation:](https://github.com/MichaLasry/Final-project/wiki/Model-of-Cloud-Attunation)
+ - [Snow Attunation:](https://github.com/MichaLasry/Final-project/wiki/Model-of-Cloud-Attunation)
+
+בשלב השני נציג את טבלאות החישוב לפי נקודות זמן ואזור, כאשר העמודה הסופית היא ההנחתה הסופית.
+במחקר זה אנו מתיחסיים לחישוב ההנחתה כאשר מתרחש רק הנחתה אחת כל פעם באופן יחיד ולא כמה תופעות במקביל.
+
+
 </div>
