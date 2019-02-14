@@ -24,11 +24,11 @@
 
 
 
-![gass (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/gass.JPG)
+![gass (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/gass.JPG)
 
-![cloud (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/cloud.JPG)
+![cloud (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/cloud.JPG)
 
-![rain (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/rain.JPG)
+![rain (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/rain.JPG)
 
 **יתרונות**:
 ישנן לא מעט טכניקות שפותרות את הבעיה של ההשפעות האטמוספריות על ידי השהייה לווינית או שהן משאירות שוליים בשידור בכל חישוב כדי לשמור על יציבות המערכת.
@@ -51,7 +51,7 @@
 
 **תיאור הפתרון המוצע**:
 
-![uml (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/diagramA.JPG)
+![uml (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/diagramA.JPG)
 
 התרשים מתאר את המערכת שכוללת 3 שחקנים ו3 מצבים;
 
