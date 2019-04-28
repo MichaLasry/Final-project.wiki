@@ -9,5 +9,6 @@
 
 ![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/33.JPG)
 
-![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/44.JPG)
+
+
 </div>
