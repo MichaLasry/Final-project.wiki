@@ -16,7 +16,7 @@
 נציג דוגמא לטבלת אימון:
 
 אפשר לראות את העמודה המודגשת היא העמודה של ההנחתה הסופית במקרה הזה עבור עננות.
-אפשר לראות גם את רמת התדר שמשפיעה על ההנחתה הסופית בעמודה שנקראת Rcvd Frequency (GHz).
+אפשר לראות גם את רמת התדר שמשפיעה על ההנחתה הסופית בעמודה שנקראת (Rcvd Frequency (GHz.
 ![gass (this one for is taken from basecamp - a project management service)](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/%D7%93%D7%A7%D7%9434.JPG)
 
 
