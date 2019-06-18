@@ -14,5 +14,5 @@ a and b:
 
 ![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/Snow-wet-dry.JPG)
 
-אורך הגך מחושב בקירוב של 1.55.
+אורך הגל מחושב בקירוב של 1.55.
 </div>
