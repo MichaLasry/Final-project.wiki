@@ -14,5 +14,5 @@ a and b:
 
 ![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/Snow-wet-dry.JPG)
 
-אורך הגל מחושב בקירוב של 1.55.
+אורך הגל מחושב בקירוב של 2.4, 10, 15, 23, 32, 48, ו72 GHz.
 </div>
