@@ -2,11 +2,20 @@
 
 #  מודל להנחתת סופות חול ואבק:
 
-![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/%D7%9E%D7%99%D7%93%D7%95%D7%9C%20%D7%A1%D7%95%D7%A4%D7%95%D7%AA%20%D7%97%D7%95%D7%9C%20%D7%95%D7%90%D7%91%D7%A7.JPG)
+המודל המשיג תוצאות הקרובות ביותר לממצאים אמיתיים הינו מודל הנקרא Hlshaikh Model שמחשב את ההנחתה  עבור סופות חול ואבק בצורה הבאה:
 
-![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/%D7%94%D7%AA%D7%A4%D7%9C%D7%92%D7%95%D7%AA%20%D7%97%D7%9C%D7%A7%D7%99%D7%A7%20%D7%9C%D7%90%20%D7%90%D7%97%D7%99%D7%93.JPG)
+A=re/v (x+yre^2 f^2+zre^(3f^3 ) )[dB/km]
 
-![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/%D7%94%D7%AA%D7%A4%D7%9C%D7%92%D7%95%D7%AA%20%D7%97%D7%9C%D7%A7%D7%99%D7%A7%20%D7%9C%D7%90%20%D7%90%D7%97%D7%99%D7%93.JPG%202.JPG)
+כאשר:
 
-![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/%D7%94%D7%9E%D7%A9%D7%9A%20%D7%9E%D7%99%D7%93%D7%95%D7%9C1.JPG)
+Re= גודל רדיוס מזערי של חלקיקי האבק והחול.
+
+V= הנראות,
+
+f=,תדירות רמת GHZ,
+
+![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/xyz.JPG)
+
+![](https://github.com/MichaLasry/Final-project/blob/master/pic%20folder/dialectric.JPG)
+
 </div>
